@@ -23,8 +23,11 @@ The code, methodology and results of my MSc thesis at HEC Lausanne. It asks whet
 ## Background
 
 - **Research Assistant, HEC Lausanne (2024–2026):** football analytics, player valuation and club finances. I built data pipelines covering 168+ leagues and standardized 250+ club financial reports.
-- **Aranzadi LA LEY (2022–2024):** ran the corporate website and Oracle Eloqua, and led the Eloqua migration out of Thomson Reuters.
+- **Aranzadi LA LEY, Karnov Group (2022–2024):** ran the corporate website and Oracle Eloqua, and led the Eloqua migration from Thomson Reuters to Karnov.
 - **Thomson Reuters (2017–2022):** marketing automation, web operations, analytics and consent management for Spain.
+- **Manzanos Enterprises (2016–2017):** websites, digital marketing and IT support for a winery group in Navarra.
+- **DAPP Publicaciones Jurídicas (2015–2016):** built a search engine for legal content in PHP, SQL and JavaScript, and worked on websites and digital marketing.
+- **Freelance (2012–2018):** websites and digital marketing for small businesses in Italy and Spain, including tourism portals for the Cinque Terre and Portofino.
 
 ## Tools
 
