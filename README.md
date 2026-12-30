@@ -1,41 +1,41 @@
 # Aitor Cacciola
 
-Business analyst focused on data, digital operations, and AI-enabled process improvement.
+I'm a PhD researcher in Management at HEC Lausanne, specializing in Accounting & Control. My supervisor is Prof. Florian Habermann, and Prof. Antonio Dávila is my co-supervisor.
 
-I have 10+ years of experience translating business needs and stakeholder questions into digital, data, and automation solutions across web, CRM, marketing automation, BI, consent governance, and post-M&A platform migrations in regulated multinational environments. My current work focuses on reproducible analytics pipelines, data quality, applied modelling, KPI construction, and decision-ready reporting, with a particular interest in football intelligence and financial performance.
+Before the PhD I spent more than 10 years in digital marketing, CRM and marketing automation, including at Thomson Reuters and Aranzadi LA LEY (Karnov Group).
 
-## Featured Project
+## Research interests
+
+- Corporate sustainability, disclosure and materiality
+- Sustainability disclosure in professional sports
+- AI in accounting
+
+## Featured project
 
 ### [Football Squad Efficiency](https://github.com/aitorcacciola/football-squad-efficiency)
 
-Reproducible LaLiga football analytics pipeline for an MSc thesis on squad efficiency, player deployment, salaries, and club financial outcomes.
+The code, methodology and results of my MSc thesis at HEC Lausanne. It asks whether LaLiga clubs use their squads efficiently, measuring the squad value they put on the pitch rather than what they own.
 
-The project covers the full workflow:
+- 80 club-seasons, 2022/23 to 2025/26 (financial results to 2024/25)
+- Player-match data from Transfermarkt, salaries from Capology, and club financial statements
+- Compares deployed squad value and cost with points, revenue and EBIT
 
-- Transfermarkt player-match data extraction and validation;
-- Capology salary extraction, matching, imputation, and payroll checks;
-- financial-statement ingestion and club-season normalization;
-- squad-efficiency KPI construction for deployment, resource allocation, and benchmarking;
-- final squad-efficiency analysis with regression tests, benchmark scores, tables, and figures.
+## Background
 
-## What I Work On
-
-- business analysis across digital operations, CRM, BI, and automation workflows;
-- stakeholder discovery, requirements capture, KPI definition, and analytical framing;
-- data pipelines, data quality, and governance for messy real-world sources;
-- dashboards, reporting, and analytical storytelling for stakeholders;
-- GenAI and agentic AI applied operationally to scraping, ETL, EDA, modelling, documentation, and reporting;
-- sports analytics, football intelligence, and finance-valuation-performance benchmarking.
+- **Research Assistant, HEC Lausanne (2024–2026):** football analytics, player valuation and club finances. I built data pipelines covering 168+ leagues and standardized 250+ club financial reports.
+- **Aranzadi LA LEY (2022–2024):** ran the corporate website and Oracle Eloqua, and led the Eloqua migration out of Thomson Reuters.
+- **Thomson Reuters (2017–2022):** marketing automation, web operations, analytics and consent management for Spain.
 
 ## Tools
 
-**Data & analytics:** Python, pandas, Jupyter, SQL, R, BigQuery, Power Query, Power BI, Tableau, Alteryx, scikit-learn, XGBoost.
+**Data:** Python, pandas, Jupyter, R, SQL, BigQuery, Power Query, Power BI, Tableau, Alteryx, scikit-learn, XGBoost
 
-**Digital operations & MarTech:** GA4/GTM, Oracle Eloqua, Adobe Experience Manager, Microsoft Dynamics, SAP, OneTrust, Didomi, Qualtrics.
+**Marketing technology:** Oracle Eloqua, Adobe Experience Manager, GA4, GTM, OneTrust, Didomi, Qualtrics. Also worked with Microsoft Dynamics and SAP.
 
-**Web & automation:** HTML, CSS, JavaScript, PHP, WordPress, Git, LLM-assisted coding and workflow automation.
+**Web:** HTML, CSS, JavaScript, PHP, WordPress, Git
 
-## Links
+**AI:** Claude Code, Codex and Copilot for scraping, data cleaning, modelling and documentation
 
-- [Flagship repository: football-squad-efficiency](https://github.com/aitorcacciola/football-squad-efficiency)
-- [LinkedIn](https://www.linkedin.com/in/aitor-cacciola)
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/aitor-cacciola)
