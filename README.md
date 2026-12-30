@@ -2,7 +2,7 @@
 
 I'm a PhD researcher in Management at HEC Lausanne, specializing in Accounting & Control. My supervisor is Prof. Florian Habermann, and Prof. Antonio Dávila is my co-supervisor.
 
-Before the PhD I spent more than 10 years in digital marketing, CRM and marketing automation, including at Thomson Reuters and Aranzadi LA LEY (Karnov Group).
+Before the PhD I spent more than ten years in MarTech (marketing automation, CRM and web operations) and digital marketing, including over seven at Thomson Reuters and Aranzadi LA LEY (Karnov Group). I also have years of experience in data analytics with Excel, SQL, R, Python and AI tools.
 
 ## Research interests
 
